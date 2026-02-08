@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🚦 Radar TSR20 - Configuración</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', sans-serif; background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); min-height: 100vh; color: #fff; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 20px; }
+        header { text-align: center; padding: 30px 0; border-bottom: 2px solid #0f3460; margin-bottom: 30px; }
+        header h1 { font-size: 2.5em; margin-bottom: 10px; }
+        header .subtitle { color: #e94560; font-size: 1.2em; }
+        .main-content { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; }
+        .card { background: rgba(255,255,255,0.05); border-radius: 15px; padding: 25px; backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.1); }
+        .card h2 { color: #e94560; margin-bottom: 20px; padding-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.2); }
+        .form-group { margin-bottom: 20px; }
+        .form-group label { display: block; margin-bottom: 8px; font-weight: bold; color: #a0a0a0; }
+        .form-group input, .form-group select { width: 100%; padding: 12px; border: 1px solid rgba(255,255,255,0.2); border-radius: 8px; background: rgba(0,0,0,0.3); color: #fff; font-size: 1em; }
+        .form-group input:focus, .form-group select:focus { outline: none; border-color: #e94560; box-shadow: 0 0 10px rgba(233,69,96,0.3); }
+        .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+        .btn { padding: 12px 25px; border: none; border-radius: 8px; cursor: pointer; font-size: 1em; font-weight: bold; transition: all 0.3s ease; text-transform: uppercase; letter-spacing: 1px; }
+        .btn-primary { background: linear-gradient(135deg, #e94560 0%, #c73659 100%); color: #fff; }
+        .btn-primary:hover { transform: translateY(-2px); box-shadow: 0 5px 20px rgba(233,69,96,0.4); }
+        .btn-secondary { background: linear-gradient(135deg, #0f3460 0%, #16213e 100%); color: #fff; border: 1px solid rgba(255,255,255,0.2); }
+        .btn-secondary:hover { background: linear-gradient(135deg, #16213e 0%, #0f3460 100%); }
+        .btn-success { background: linear-gradient(135deg, #00d9a5 0%, #00b894 100%); color: #1a1a2e; }
+        .btn-danger { background: linear-gradient(135deg, #ff7675 0%, #d63031 100%); color: #fff; }
+        .btn-group { display: flex; gap: 10px; margin-top: 20px; }
+        .speed-display { text-align: center; padding: 40px; background: rgba(0,0,0,0.3); border-radius: 15px; margin-bottom: 20px; }
+        .speed-value { font-size: 6em; font-weight: bold; color: #00d9a5; text-shadow: 0 0 30px rgba(0,217,165,0.5); }
+        .speed-unit { font-size: 1.5em; color: #a0a0a0; }
+        .direction-display { text-align: center; padding: 15px; background: rgba(0,0,0,0.2); border-radius: 10px; margin-top: 20px; }
+        .status-indicator { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 10px; animation: pulse 2s infinite; }
+        .status-connected { background: #00d9a5; }
+        .status-disconnected { background: #ff7675; animation: none; }
+        @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: 0.5; } }
+        .log-container { background: rgba(0,0,0,0.5); border-radius: 10px; padding: 15px; height: 200px; overflow-y: auto; font-family: 'Courier New', monospace; font-size: 0.9em; margin-top: 20px; }
+        .log-entry { padding: 5px 0; border-bottom: 1px solid rgba(255,255,255,0.1); }
+        .log-entry.success { color: #00d9a5; }
+        .log-entry.error { color: #ff7675; }
+        .log-entry.info { color: #74b9ff; }
+        .range-info { font-size: 0.8em; color: #a0a0a0; margin-top: 5px; }
+        .full-width { grid-column: 1 / -1; }
+        .info-box { background: rgba(233,69,96,0.1); border: 1px solid rgba(233,69,96,0.3); border-radius: 10px; padding: 20px; margin-top: 20px; }
+        .info-box h3 { color: #e94560; margin-bottom: 10px; }
+        .info-box ul { list-style: none; padding-left: 0; }
+        .info-box li { padding: 5px 0; color: #a0a0a0; }
+        .info-box li::before { content: "•"; color: #e94560; margin-right: 10px; }
+        @media (max-width: 768px) { .main-content { grid-template-columns: 1fr; } .form-row { grid-template-columns: 1fr; } .speed-value { font-size: 4em; } }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🚦 Radar TSR20</h1>
+            <p class="subtitle">Panel de Configuración y Monitoreo</p>
+        </header>
+        <div class="main-content">
+            <div class="card">
+                <h2>📡 Conexión Serial</h2>
+                <div class="form-group">
+                    <label for="port">Puerto COM</label>
+                    <select id="port"><option value="">Cargando puertos...</option></select>
+                </div>
+                <div class="form-group">
+                    <label for="baudrate">Velocidad (Baud Rate)</label>
+                    <select id="baudrate"><option value="9600">9600 bps</option><option value="115200" selected>115200 bps</option></select>
+                </div>
+                <div class="btn-group">
+                    <button class="btn btn-success" onclick="connectRadar()">Conectar</button>
+                    <button class="btn btn-danger" onclick="disconnectRadar()">Desconectar</button>
+                </div>
+                <div class="info-box">
+                    <h3>📋 Estado</h3>
+                    <p><span id="status-indicator" class="status-indicator status-disconnected"></span><span id="status-text">Desconectado</span></p>
+                    <p id="connection-info" style="margin-top:10px;color:#a0a0a0;">-</p>
+                </div>
+            </div>
+            <div class="card">
+                <h2>📊 Lectura en Tiempo Real</h2>
+                <div class="speed-display">
+                    <div class="speed-value" id="speed-value">--</div>
+                    <div class="speed-unit">km/h</div>
+                </div>
+                <div class="direction-display"><strong>Dirección:</strong> <span id="direction-value">Sin datos</span></div>
+                <button class="btn btn-secondary" onclick="readVersion()" style="width:100%;margin-top:15px;">📄 Leer Versión</button>
+            </div>
+            <div class="card full-width">
+                <h2>⚙️ Configuración del Radar</h2>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="sensitivity">Sensibilidad (1-9)</label>
+                        <input type="number" id="sensitivity" min="1" max="9" value="{{ config.sensitivity }}">
+                        <p class="range-info">Valor típico: 4-6</p>
+                    </div>
+                    <div class="form-group">
+                        <label for="angle">Ángulo (0-30°)</label>
+                        <input type="number" id="angle" min="0" max="30" value="{{ config.angle }}">
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="directional">Dirección</label>
+                        <select id="directional">
+                            <option value="0" {% if config.directional == 0 %}selected{% endif %}>Bidireccional</option>
+                            <option value="1" {% if config.directional == 1 %}selected{% endif %}>Entrada (IN)</option>
+                            <option value="2" {% if config.directional == 2 %}selected{% endif %}>Salida (OUT)</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="upper_velocity">Límite Superior (km/h)</label>
+                        <input type="number" id="upper_velocity" min="1" max="200" value="{{ config.upper_velocity }}">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="lower_velocity">Límite Inferior (km/h)</label>
+                    <input type="number" id="lower_velocity" min="1" max="200" value="{{ config.lower_velocity }}">
+                </div>
+                <div class="btn-group">
+                    <button class="btn btn-primary" onclick="saveConfig()">💾 Guardar</button>
+                    <button class="btn btn-secondary" onclick="resetForm()">🔄 Restablecer</button>
+                </div>
+            </div>
+            <div class="card full-width">
+                <h2>🔧 Comandos Personalizados</h2>
+                <div class="form-group">
+                    <label for="custom-command">Comando Hexadecimal</label>
+                    <input type="text" id="custom-command" placeholder="AA AA 00 02 02 00 00 00 00 00 00 00 55 55">
+                </div>
+                <button class="btn btn-secondary" onclick="sendCustomCommand()">📤 Enviar</button>
+                <div class="log-container" id="command-log"><div class="log-entry info">📝 Registro de comandos...</div></div>
+            </div>
+            <div class="card full-width">
+                <h2>📖 Información</h2>
+                <div class="info-box">
+                    <h3>🔌 Protocolo Serial</h3>
+                    <ul>
+                        <li><strong>Puerto:</strong> COM4 (defecto)</li>
+                        <li><strong>Baud Rate:</strong> 9600 o 115200 bps</li>
+                        <li><strong>Cabecera:</strong> 0xAA 0xAA</li>
+                        <li><strong>Trama:</strong> 0x0C 0x07 (16 bytes)</li>
+                    </ul>
+                </div>
+                <div class="info-box">
+                    <h3>📐 Fórmula</h3>
+                    <p style="color:#a0a0a0;margin-top:10px;">Velocidad = ((B5 >> 5) * 256 + B6) / 10 km/h</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script>
+        let statusInterval = null;
+        document.addEventListener('DOMContentLoaded', function() { loadPorts(); });
+        async function loadPorts() {
+            try {
+                const response = await fetch('/api/ports');
+                const data = await response.json();
+                const select = document.getElementById('port');
+                select.innerHTML = '';
+                if (data.ports.length === 0) {
+                    select.innerHTML = '<option value="">No se encontraron puertos</option>';
+                } else {
+                    data.ports.forEach(p => {
+                        const option = document.createElement('option');
+                        option.value = p.port;
+                        option.textContent = p.port + ' - ' + (p.description || 'Sin descripción');
+                        if (p.port === data.current) option.selected = true;
+                        select.appendChild(option);
+                    });
+                }
+            } catch (error) { console.error('Error:', error); }
+        }
+        async function connectRadar() {
+            const port = document.getElementById('port').value;
+            const baudrate = document.getElementById('baudrate').value;
+            if (!port) { alert('Selecciona un puerto COM'); return; }
+            addLog('Conectando a ' + port + '...', 'info');
+            try {
+                const response = await fetch('/api/connect', { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify({port, baudrate: parseInt(baudrate)}) });
+                const data = await response.json();
+                if (data.success) { addLog('✓ ' + data.message, 'success'); updateStatus(true, port, baudrate); startStatusMonitoring(); }
+                else { addLog('✗ ' + data.message, 'error'); updateStatus(false); }
+            } catch (error) { addLog('✗ Error: ' + error.message, 'error'); }
+        }
+        async function disconnectRadar() {
+            try {
+                const response = await fetch('/api/disconnect', { method: 'POST' });
+                const data = await response.json();
+                if (data.success) { addLog('✓ Desconectado', 'success'); updateStatus(false); stopStatusMonitoring(); }
+            } catch (error) { addLog('✗ Error: ' + error.message, 'error'); }
+        }
+        function startStatusMonitoring() {
+            if (statusInterval) clearInterval(statusInterval);
+            statusInterval = setInterval(async () => {
+                try {
+                    const response = await fetch('/api/status');
+                    const data = await response.json();
+                    if (data.connected) {
+                        document.getElementById('speed-value').textContent = data.speed;
+                        document.getElementById('direction-value').textContent = data.direction;
+                        document.getElementById('connection-info').textContent = data.port + ' @ ' + data.baudrate + ' bps';
+                    }
+                } catch (error) { console.error(error); }
+            }, 500);
+        }
+        function stopStatusMonitoring() {
+            if (statusInterval) { clearInterval(statusInterval); statusInterval = null; }
+            document.getElementById('speed-value').textContent = '--';
+            document.getElementById('direction-value').textContent = 'Sin datos';
+        }
+        function updateStatus(connected, port, baudrate) {
+            const indicator = document.getElementById('status-indicator');
+            const text = document.getElementById('status-text');
+            const info = document.getElementById('connection-info');
+            if (connected) {
+                indicator.className = 'status-indicator status-connected';
+                text.textContent = 'Conectado';
+                info.textContent = port + ' @ ' + baudrate + ' bps';
+            } else {
+                indicator.className = 'status-indicator status-disconnected';
+                text.textContent = 'Desconectado';
+                info.textContent = '-';
+            }
+        }
+        async function saveConfig() {
+            const config = {
+                sensitivity: parseInt(document.getElementById('sensitivity').value),
+                angle: parseInt(document.getElementById('angle').value),
+                directional: parseInt(document.getElementById('directional').value),
+                upper_velocity: parseInt(document.getElementById('upper_velocity').value),
+                lower_velocity: parseInt(document.getElementById('lower_velocity').value)
+            };
+            if (config.sensitivity < 1 || config.sensitivity > 9) { alert('Sensibilidad 1-9'); return; }
+            if (config.angle < 0 || config.angle > 30) { alert('Ángulo 0-30°'); return; }
+            try {
+                const response = await fetch('/api/config', { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify(config) });
+                const data = await response.json();
+                if (data.success) addLog('✓ Configuración guardada', 'success');
+                else addLog('✗ Error: ' + data.message, 'error');
+            } catch (error) { addLog('✗ Error: ' + error.message, 'error'); }
+        }
+        function resetForm() {
+            document.getElementById('sensitivity').value = 4;
+            document.getElementById('angle').value = 0;
+            document.getElementById('directional').value = 0;
+            document.getElementById('upper_velocity').value = 200;
+            document.getElementById('lower_velocity').value = 5;
+            addLog('🔄 Formulario restablecido', 'info');
+        }
+        async function readVersion() {
+            addLog('📄 Solicitando versión...', 'info');
+            try {
+                const response = await fetch('/api/read_version', { method: 'POST' });
+                const data = await response.json();
+                if (data.success) addLog('✓ Respuesta: ' + data.response, 'success');
+            } catch (error) { addLog('✗ Error: ' + error.message, 'error'); }
+        }
+        async function sendCustomCommand() {
+            const command = document.getElementById('custom-command').value.trim();
+            if (!command) { alert('Introduce un comando'); return; }
+            addLog('📤 Enviando: ' + command, 'info');
+            try {
+                const response = await fetch('/api/command', { method: 'POST', headers: {'Content-Type':'application/json'}, body: JSON.stringify({command}) });
+                const data = await response.json();
+                if (data.success) { addLog('✓ Enviado: ' + data.sent, 'success'); if (data.response) addLog('📥 Respuesta: ' + data.response, 'info'); }
+            } catch (error) { addLog('✗ Error: ' + error.message, 'error'); }
+        }
+        function addLog(message, type) {
+            const log = document.getElementById('command-log');
+            const entry = document.createElement('div');
+            entry.className = 'log-entry ' + type;
+            const timestamp = new Date().toLocaleTimeString();
+            entry.textContent = '[' + timestamp + '] ' + message;
+            log.insertBefore(entry, log.firstChild);
+            while (log.children.length > 50) log.removeChild(log.lastChild);
+        }
+    </script>
+</body>
+</html>

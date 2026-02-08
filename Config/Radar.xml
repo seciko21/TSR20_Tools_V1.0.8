@@ -1,0 +1,7 @@
+<Project id="1" name="Project">
+  <radar>
+	<RadarType id="7" name="TSR20">
+      <communication>COMD</communication>
+    </RadarType>
+  </radar>
+</Project>

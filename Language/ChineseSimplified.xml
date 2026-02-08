@@ -1,0 +1,118 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Softimite Language="简体中文">
+  <Form>
+    <!--通用信息-->
+    <Name>CurrencyInfo</Name>
+    <Controls>
+      <Control name="Prompt" text="提示" />
+      <Control name="Error" text="错误" />
+      <Control name="Determine" text="是否退出" />
+      <Control name="System_Name" text="TSR20 Tools v1.0.8" />
+    </Controls>
+  </Form>
+
+  <Form>
+    <!--主界面-->
+    <Name>MainForm</Name>
+    <Controls>
+      <Control name="tb_Help" text="帮助" />
+      <Control name="ts_Upgrade" text="固件升级" />
+      <Control name="skinLabel1" text="速  度" />
+      <Control name="skinTabPage1" text="视频预览" />
+      <Control name="skinTabPage5" text="数据存储" />
+      <Control name="A1" text="设备商" />
+      <Control name="label1" text="IP地址" />
+      <Control name="A3" text="用户名" />
+      <Control name="A4" text="密   码" />
+      <Control name="but_Video" text="开启视频" />
+      <Control name="but_Video_Close" text="关闭视频" />
+      <Control name="ts_File" text="单个文本记录行数" />
+      <Control name="label2" text="行" />--
+      <Control name="chb_Disjunctor" text="已开启" />
+      <Control name="chb_Disjunctor_Close" text="已关闭" />
+      <Control name="ts_Roue" text="文件路径" />
+      <Control name="skinTabPage2" text="通信设置" />
+      <Control name="skinTabPage3" text="雷达参数" />
+      <Control name="rb_Serial" text="串口连接" />
+      <Control name="rb_WiFi" text="Wi-Fi连接" />
+      <Control name="C1" text="串  口  号" />
+      <Control name="but_COM" text="连接设备" />
+      <Control name="but_COM_Close" text="断开连接" />
+      <Control name="label3" text="安装角度" />
+      <Control name="label9" text="灵 敏 度" />
+      <Control name="label10" text="响应时间" />
+      <Control name="label13" text="工作模式" />
+      <Control name="label4" text="检测方向" />
+      <Control name="label6" text="测速下限" />
+      <Control name="label7" text="测速上限" />
+      <Control name="label8" text="安装方式" />
+      <Control name="but_Defult" text="恢复出厂" />
+      <Control name="but_Calibration" text="计量标定" />
+      <Control name="but_Read" text="读取设置" />
+      <Control name="but_Send" text="保存设置" />
+      <Control name="A5" text="固件版本： " />
+      <Control name="label5" text="当前时间：" />
+      <Control name="Direction_Both" text="       双向" />
+      <Control name="Direction_Come" text="       来向" />
+      <Control name="Direction_Go" text="       去向" />
+      <Control name="Fastest" text="     横装" />
+      <Control name="Nearest" text="     竖装" />
+      <Control name="Touch" text="      触发" />
+      <Control name="Last" text="      持续" />
+      <Control name="label11" text="雷达编号" />
+      <Control name="lb_OnOrOff" text="开关量" />
+      <Control name="Off" text="       常闭" />
+      <Control name="On" text="       常开" />
+    </Controls>
+  </Form>
+
+  <Form>
+    <!--信息-->
+    <Name>MsgInfo</Name>
+    <Controls>
+      <Control name="MsgExist" text="TSR20 Tools 平台已运行" />
+      <Control name="MsgLanguage" text="语言" />
+      <Control name="MsgChinese" text="简体中文" />
+      <Control name="MsgEnglish" text="英语" />
+      <Control name="Msg1" text="请选择文件路径" />
+      <Control name="Msg2" text="安装角度区间【0-30】" />
+      <Control name="Msg3" text="测速下限区间【1-200】" />
+      <Control name="Msg4" text="网络连接异常" />
+      <Control name="Msg5" text="请检查是否有数据为空" />
+      <Control name="Msg6" text="文件行数设置过大。" />
+      <Control name="Msg7" text="摄像头开启失败，请检查摄像头IP地址、是否正常工作。" />
+      <Control name="Msg8" text="当前电脑没有该盘符，请到【系统设置--数据储存】选项修改储存目录" />
+      <Control name="Msg9" text="请检查IP格式是否正确" />
+      <Control name="Msg10" text="WIFI连接异常" />
+      <Control name="Msg11" text="请联系管理员" />
+      <Control name="Msg12" text="未能读取版本号，请断电重试" />
+      <Control name="Msg13" text="雷达正在升级，请稍候..." />
+      <Control name="Msg14" text="升级成功" />
+      <Control name="Msg15" text="升级失败，请断电重试" />
+      <Control name="Msg16" text="测速上限区间【1-500】" />
+      
+    </Controls>
+  </Form>
+  
+  <Form>
+    <!--升级界面-->
+    <Name>FirmwareForm</Name>
+    <Controls>
+      <Control name="ts_Main" text="雷达升级" />
+      <Control name="A1" text="雷达型号：" />
+      <Control name="A3" text="雷达固件：" />
+      <Control name="txt_File" text="固件文件" />
+      <Control name="But_Check" text="选   择" />
+      <Control name="But_UpWAN" text="升   级" />
+      <Control name="A8" text="当前版本：" />
+      <Control name="A9" text="雷达编号：" />
+      <Control name="A10" text="固件密码：" />
+      <Control name="txt_No" text="雷达编号" />
+      <Control name="txt_Pass" text="固件密码" />
+      <Control name="But_GetCAN" text="获   取" />
+      <Control name="A12" text="串口号：" />
+      <Control name="A13" text="波特率：" />
+    </Controls>
+  </Form>
+  
+</Softimite>

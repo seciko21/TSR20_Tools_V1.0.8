@@ -1,0 +1,17 @@
+[2026-02-06 09:07:05.368] ============================================================
+[2026-02-06 09:07:05.368] INICIO - Monitor de Radar TSR20 TCP/IP
+[2026-02-06 09:07:05.368] Servidor: 192.168.4.36:3000
+[2026-02-06 09:07:05.368] Usuario: root
+[2026-02-06 09:07:05.369] ============================================================
+[2026-02-06 09:07:05.370] Conectando a 192.168.4.36:3000...
+[2026-02-06 09:07:05.372] + Conexion exitosa al radar 192.168.4.36:3000
+[2026-02-06 09:07:05.552] Velocidad fuera de rango descartada: 0 km/h
+[2026-02-06 09:08:08.035] Error inesperado: 'hex' is not a text encoding; use codecs.encode() to handle arbitrary codecs
+[2026-02-06 09:08:08.062] Traceback (most recent call last):
+  File "D:\TSR20_Tools_V1.0.8-EN\TSR20_Tools_V1.0.8\radar_tcp_reader.py", line 219, in monitor_radar
+    result = parse_packet(packet)
+  File "D:\TSR20_Tools_V1.0.8-EN\TSR20_Tools_V1.0.8\radar_tcp_reader.py", line 149, in parse_packet
+    'raw_data': data_raw.encode('hex') if isinstance(data_raw, str) else data_raw.hex(),
+                ~~~~~~~~~~~~~~~^^^^^^^
+LookupError: 'hex' is not a text encoding; use codecs.encode() to handle arbitrary codecs
+

@@ -1,0 +1,21 @@
+[2026-02-06 13:14:21.307] ============================================================
+[2026-02-06 13:14:21.307] INICIO - Monitor de Radar TSR20 TCP/IP
+[2026-02-06 13:14:21.307] Servidor: 192.168.4.152:3000
+[2026-02-06 13:14:21.307] Usuario: root
+[2026-02-06 13:14:21.307] ============================================================
+[2026-02-06 13:14:21.309] Conectando a 192.168.4.152:3000...
+[2026-02-06 13:14:21.312] + Conexion exitosa al radar 192.168.4.152:3000
+[2026-02-06 13:14:21.728] Velocidad fuera de rango descartada: 0 km/h
+[2026-02-06 13:14:32.239] Error inesperado: a bytes-like object is required, not 'str'
+[2026-02-06 13:14:32.274] Traceback (most recent call last):
+  File "D:\TSR20_Tools_V1.0.8-EN\TSR20_Tools_V1.0.8\radar_tcp_reader.py", line 219, in monitor_radar
+    result = parse_packet(packet)
+  File "D:\TSR20_Tools_V1.0.8-EN\TSR20_Tools_V1.0.8\radar_tcp_reader.py", line 149, in parse_packet
+    'raw_data': codecs.encode(data_raw, 'hex') if isinstance(data_raw, str) else data_raw.hex(),
+                ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^
+  File "C:\Users\secik\anaconda3\Lib\encodings\hex_codec.py", line 15, in hex_encode
+    return (binascii.b2a_hex(input), len(input))
+            ~~~~~~~~~~~~~~~~^^^^^^^
+TypeError: a bytes-like object is required, not 'str'
+encoding with 'hex' codec failed
+

@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monitor de Radar</title>
+    <link rel="icon" href="{{ url_for('static', filename='favicon.ico') }}" type="image/x-icon">
+    
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f0f0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+        }
+        .nav-bar {
+            width: 100%;
+            background-color: #333;
+            text-align: center;
+            padding: 10px 0;
+            position: fixed;
+            top: 0;
+            z-index: 1000;
+        }
+        .nav-bar a {
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .nav-bar a:hover {
+            background-color: #575757;
+        }
+        .container {
+            display: flex;
+            justify-content: space-around;
+            width: 90%;
+            max-width: 1200px;
+            margin-top: 80px;
+        }
+        .content {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            flex-basis: 45%;
+        }
+        h1 {
+            color: #333;
+            margin-bottom: 20px;
+        }
+        .speed-gauge-container {
+            width: 100%;
+            max-width: 400px;
+            margin: auto;
+            position: relative;
+        }
+        .speed-gauge {
+            width: 100%;
+        }
+        .speed-value {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 2em;
+            font-weight: bold;
+            color: #333;
+        }
+        .speed-unit {
+            font-size: 0.5em;
+            color: #666;
+        }
+        .hidden {
+            display: none;
+        }
+        #event-log-container {
+            width: 90%;
+            max-width: 1200px;
+            margin-top: 80px;
+        }
+        #event-log-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+        #event-log-table th, #event-log-table td {
+            border: 1px solid #ddd;
+            padding: 8px;
+            text-align: center;
+        }
+        #event-log-table th {
+            background-color: #f2f2f2;
+            color: #333;
+        }
+        #event-log-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        button {
+            margin-top: 10px;
+            padding: 10px 20px;
+            font-size: 1em;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+            background-color: #007BFF;
+            color: white;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <div class="nav-bar">
+        <a href="#" id="view-dashboard">Dashboard</a>
+        <a href="#" id="view-log">Bitácora de Eventos</a>
+    </div>
+
+    <div id="dashboard-section">
+        <h1>Monitor de Velocidad del Radar</h1>
+        <div class="container">
+            <div class="content">
+                <h2>Transmisión de Video</h2>
+                <img id="video-feed" src="{{ url_for('video_feed') }}" alt="Video Stream" style="width:100%; border-radius:8px;">
+                <button id="toggle-video">Detener Video</button>
+            </div>
+            <div class="content">
+                <h2>Velocidad Actual</h2>
+                <div class="speed-gauge-container">
+                    <img src="{{ url_for('static', filename='speed-gauge.png') }}" class="speed-gauge" alt="Velocímetro">
+                    <div class="speed-value">
+                        <span id="current-speed">0</span>
+                        <span class="speed-unit">km/h</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="event-log-section" class="hidden">
+        <h1>Bitácora de Eventos</h1>
+        <div id="event-log-container" class="content">
+            <table id="event-log-table">
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Fecha y Hora</th>
+                        <th>Velocidad (km/h)</th>
+                        <th>Captura</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // WebSocket for speed data
+            const speedElement = document.getElementById('current-speed');
+            const ws = new WebSocket("ws://" + window.location.hostname + ":5678");
+
+            ws.onmessage = function(event) {
+                const data = JSON.parse(event.data);
+                if (data.speed !== undefined) {
+                    speedElement.textContent = data.speed;
+                }
+            };
+            ws.onerror = function(error) {
+                console.error("WebSocket error:", error);
+            };
+            ws.onclose = function() {
+                console.log("WebSocket closed. Attempting to reconnect...");
+            };
+
+            // Video stream toggle logic
+            const videoElement = document.getElementById('video-feed');
+            const toggleButton = document.getElementById('toggle-video');
+            let isVideoPlaying = true;
+
+            toggleButton.addEventListener('click', () => {
+                if (isVideoPlaying) {
+                    videoElement.src = "";
+                    toggleButton.textContent = "Ver Video";
+                    isVideoPlaying = false;
+                } else {
+                    videoElement.src = "{{ url_for('video_feed') }}";
+                    toggleButton.textContent = "Detener Video";
+                    isVideoPlaying = true;
+                }
+            });
+
+            // View toggling logic
+            const dashboardSection = document.getElementById('dashboard-section');
+            const eventLogSection = document.getElementById('event-log-section');
+            const viewDashboardLink = document.getElementById('view-dashboard');
+            const viewLogLink = document.getElementById('view-log');
+            const eventLogTableBody = document.querySelector('#event-log-table tbody');
+
+            function showDashboard() {
+                dashboardSection.classList.remove('hidden');
+                eventLogSection.classList.add('hidden');
+                if (!isVideoPlaying) {
+                    videoElement.src = "{{ url_for('video_feed') }}";
+                    toggleButton.textContent = "Detener Video";
+                    isVideoPlaying = true;
+                }
+            }
+
+            function showLog() {
+                dashboardSection.classList.add('hidden');
+                eventLogSection.classList.remove('hidden');
+                fetchEventLog();
+                videoElement.src = "";
+                toggleButton.textContent = "Ver Video";
+                isVideoPlaying = false;
+            }
+
+            viewDashboardLink.addEventListener('click', (e) => {
+                e.preventDefault();
+                showDashboard();
+            });
+
+            viewLogLink.addEventListener('click', (e) => {
+                e.preventDefault();
+                showLog();
+            });
+
+            // Function to fetch and display event log data with download links
+            function fetchEventLog() {
+                fetch('/history_data')
+                    .then(response => response.json())
+                    .then(data => {
+                        eventLogTableBody.innerHTML = '';
+                        data.forEach((item, index) => {
+                            const row = document.createElement('tr');
+                            row.innerHTML = `
+                                <td>${index + 1}</td>
+                                <td>${item.timestamp}</td>
+                                <td>${item.speed}</td>
+                                <td>
+                                    <a href="/captures/${item.filename}" download="${item.filename}">Descargar Imagen</a>
+                                    <br>
+                                    <a href="/download_data/${item.filename}" download="velocidad_${item.speed}kmh.txt">Descargar Datos</a>
+                                </td>
+                            `;
+                            eventLogTableBody.appendChild(row);
+                        });
+                    })
+                    .catch(error => console.error('Error fetching event log:', error));
+            }
+        });
+    </script>
+</body>
+</html>

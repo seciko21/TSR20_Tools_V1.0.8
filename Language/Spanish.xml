@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Softimite Language="Spanish">
+  <Form>
+    <!--Información General-->
+    <Name>CurrencyInfo</Name>
+    <Controls>
+      <Control name="Prompt" text="Aviso del Sistema" />
+      <Control name="Determine" text="¿Desea Salir?" />
+      <Control name="System_Name" text="TSR20 Tools v1.0.8" />
+    </Controls>
+  </Form>
+
+  <Form>
+    <!--Interfaz Principal-->
+    <Name>MainForm</Name>
+    <Controls>
+      <Control name="tb_Help" text="Ayuda" />
+      <Control name="ts_Upgrade" text="Actualizar" />
+      <Control name="skinLabel1" text="Velocidad" />
+      <Control name="skinTabPage1" text="Cámara" />
+      <Control name="skinTabPage5" text="Guardar Datos" />
+      <Control name="A1" text="Marca" />
+      <Control name="label1" text="IP" />
+      <Control name="A3" text="Nombre" />
+      <Control name="A4" text="Contraseña" />
+      <Control name="but_Video" text="ABRIR" />
+      <Control name="but_Video_Close" text="CERRAR" />
+      <Control name="ts_File" text="Línea de Archivo" />
+      <Control name="label2" text="Línea" />
+      <Control name="chb_Disjunctor" text="Abrir" />
+      <Control name="chb_Disjunctor_Close" text="Cerrar" />
+      <Control name="ts_Roue" text="Ruta de Archivo" />
+      <Control name="skinTabPage2" text="Conectar" />
+      <Control name="skinTabPage3" text="Parámetros" />
+      <Control name="rb_Serial" text="Conexión Serial" />
+      <Control name="rb_WiFi" text="Conexión Wi-Fi" />
+      <Control name="C1" text="Número Serial" />
+      <Control name="but_COM" text="Conectar" />
+      <Control name="but_COM_Close" text="Desconectar" />
+      <Control name="label3" text="Ángulo" />
+      <Control name="label9" text="Sensibilidad" />
+      <Control name="label10" text="Tiempo de Ciclo" />
+      <Control name="label13" text="Modo de Trabajo" />
+      <Control name="label4" text="Dirección" />
+      <Control name="label6" text="Límite de Velocidad" />
+      <Control name="label7" text="Aceleración" />
+      <Control name="label8" text="Modo Fijo" />
+      <Control name="but_Defult" text="Restablecer" />
+      <Control name="but_Calibration" text="Calibrar" />
+      <Control name="but_Read" text="Leer Configuración" />
+      <Control name="but_Save" text="Guardar Configuración" />
+      <Control name="A5" text="Versión: " />
+      <Control name="label5" text="Fecha/Hora: " />
+      <Control name="Direction_Both" text="    Ambas" />
+      <Control name="Direction_Come" text="    Acerca" />
+      <Control name="Direction_Go" text="    Aleja" />
+      <Control name="Fastest" text="   Cruzado" />
+      <Control name="Nearest" text="   Erección" />
+      <Control name="Touch" text="     Tocar" />
+      <Control name="Last" text="      Último" />
+      <Control name="label11" text="ID del Radar" />
+      <Control name="lb_OnOrOff" text="Encendido/Apagado" />
+      <Control name="Off" text="    Apagado" />
+      <Control name="On" text="    Encendido" />
+    </Controls>
+  </Form>
+
+  <Form>
+    <!--Información-->
+    <Name>MsgInfo</Name>
+    <Controls>
+      <Control name="MsgExist" text="TSR20 Tools La Plataforma de Gestión está Ejecutándose" />
+      <Control name="MsgLanguage" text="Idioma" />
+      <Control name="MsgChinese" text="Chino" />
+      <Control name="MsgEnglish" text="Inglés" />
+      <Control name="Msg1" text="Por Favor Seleccione la Ruta del Archivo" />
+      <Control name="Msg2" text="Rango de Ángulo [0-30]" />
+      <Control name="Msg3" text="Rango de Límite de Velocidad [1-200]" />
+      <Control name="Msg4" text="Error de Red" />
+      <Control name="Msg5" text="Por Favor Verifique si los Datos están Vacíos" />
+      <Control name="Msg6" text="El Número de Líneas del Archivo es Demasiado Grande" />
+      <Control name="Msg7" text="Cuando la Cámara no Funciona, Verifique la IP de la Cámara y Funcione Correctamente" />
+      <Control name="Msg8" text="La Computadora no Tiene Esta Letra, Por Favor Vaya a Configuración del Sistema - Opciones de Almacenamiento de Datos para Modificar el Directorio" />
+      <Control name="Msg9" text="¿Verificar IP Correcta?" />
+      <Control name="Msg10" text="Error de Conexión WIFI" />
+      <Control name="Msg11" text="Contacte a su Administrador" />
+      <Control name="Msg12" text="Error al Leer el Número de Versión, Por Favor Reintente Apagando" />
+      <Control name="Msg13" text="El Radar se está Actualizando. Por Favor Espere un Momento..." />
+      <Control name="Msg14" text="Actualización Exitosa" />
+      <Control name="Msg15" text="Error al Actualizar, Por Favor Reintente Apagando" />
+      <Control name="Msg16" text="Rango de Límite de Aceleración [1-500]" />
+    </Controls>
+  </Form>
+
+  <Form>
+    <!--Interfaz de Actualización-->
+    <Name>FirmwareForm</Name>
+    <Controls>
+      <Control name="ts_Main" text="Actualización de Radar" />
+      <Control name="A1" text="     Tipo：" />
+      <Control name="A3" text="Posición：" />
+      <Control name="txt_File" text="Archivo de Firmware" />
+      <Control name="But_Check" text="Elegir" />
+      <Control name="But_UpWAN" text="Actualizar" />
+      <Control name="A8" text="Versión：" />
+      <Control name="A9" text="Número：" />
+      <Control name="A10" text=" Contraseña Inicial：" />
+      <Control name="txt_No" text=" Número del Radar " />
+      <Control name="txt_Pass" text="Contraseña del Firmware" />
+      <Control name="But_GetCAN" text="Obtener" />
+      <Control name="A12" text="Serial：" />
+      <Control name="A13" text=" Baud：" />
+    </Controls>
+  </Form>
+
+</Softimite>

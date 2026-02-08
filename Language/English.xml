@@ -1,0 +1,117 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Softimite Language="English">
+  <Form>
+    <!--通用信息-->
+    <Name>CurrencyInfo</Name>
+    <Controls>
+      <Control name="Prompt" text="System Prompt" />
+      <Control name="Determine" text="Whether or not to Quit" />
+      <Control name="System_Name" text="TSR20 Tools v1.0.8" />
+    </Controls>
+  </Form>
+
+  <Form>
+    <!--主界面-->
+    <Name>MainForm</Name>
+    <Controls>
+      <Control name="tb_Help" text="Help" />
+      <Control name="ts_Upgrade" text="Upgrade" />
+      <Control name="skinLabel1" text="Velocity" />
+      <Control name="skinTabPage1" text="Camera" />
+      <Control name="skinTabPage5" text="Data Save" />
+      <Control name="A1" text="Brand" />
+      <Control name="label1" text="IPAdd" />
+      <Control name="A3" text="Name" />
+      <Control name="A4" text="PaWD" />
+      <Control name="but_Video" text="OPEN" />
+      <Control name="but_Video_Close" text="CLOSE" />
+      <Control name="ts_File" text="File Line" />
+      <Control name="label2" text="Line" />
+      <Control name="chb_Disjunctor" text="Opening" />
+      <Control name="chb_Disjunctor_Close" text="Closing" />
+      <Control name="ts_Roue" text="File Path" />
+      <Control name="skinTabPage2" text="Connect" />
+      <Control name="skinTabPage3" text="Params" />
+      <Control name="rb_Serial" text="Serial Connect" />
+      <Control name="rb_WiFi" text="Wi-Fi Connect" />
+      <Control name="C1" text="SerialNum" />
+      <Control name="but_COM" text="Connection" />
+      <Control name="but_COM_Close" text="Disconnect" />
+      <Control name="label3" text="Angle" />
+      <Control name="label9" text="Sensitive" />
+      <Control name="label10" text="CycleTime" />
+      <Control name="label13" text="Work Mode" />
+      <Control name="label4" text="Direction" />
+      <Control name="label6" text="SpeedLimit" />
+      <Control name="label7" text="Speed Up" />
+      <Control name="label8" text="Fix Mode" />
+      <Control name="but_Defult" text="Reset" />
+      <Control name="but_Calibration" text="Calibration" />
+      <Control name="but_Read" text="ReadSet" />
+      <Control name="but_Send" text="SaveSet" />
+      <Control name="A5" text="Version: " />
+      <Control name="label5" text="DateTime: " />
+      <Control name="Direction_Both" text="    Both" />
+      <Control name="Direction_Come" text="    Coming" />
+      <Control name="Direction_Go" text="    Leaving" />
+      <Control name="Fastest" text="   Crossed" />
+      <Control name="Nearest" text="   Erection" />
+      <Control name="Touch" text="     Touch" />
+      <Control name="Last" text="      Last" />
+      <Control name="label11" text="Radar ID" />
+      <Control name="lb_OnOrOff" text="On/Off" />
+      <Control name="Off" text="    Off" />
+      <Control name="On" text="    On" />
+    </Controls>
+  </Form>
+
+  <Form>
+    <!--信息-->
+    <Name>MsgInfo</Name>
+    <Controls>
+      <Control name="MsgExist" text="TSR20 Tools The Management Platform is Running" />
+      <Control name="MsgLanguage" text="Language" />
+      <Control name="MsgChinese" text="Chinese" />
+      <Control name="MsgEnglish" text="English" />
+      <Control name="Msg1" text="Please Select The File Path" />
+      <Control name="Msg2" text="Angle Range[0-30]" />
+      <Control name="Msg3" text="SpeedLimit Range[1-200]" />
+      <Control name="Msg4" text="Network Fail" />
+      <Control name="Msg5" text="Please Check Whether the Data is Empty" />
+      <Control name="Msg6" text="The Number of File Lines is too Large." />
+      <Control name="Msg7" text="When the Camera is Unsuccessful, Check the IP Address of the Camera and Work Properly." />
+      <Control name="Msg8" text="The Computer does not Have this Letter, Please go to the System Settings - Data Storage Options to Modify the Store Directory" />--
+      <Control name="Msg9" text="Check IP correct?" />
+      <Control name="Msg10" text="WIFI Connection Fail" />
+      <Control name="Msg11" text="Contact Your Admin" />
+      <Control name="Msg12" text="Failed to Read the Version Number, Please Retry the Power Off" />
+      <Control name="Msg13" text="The Radar is Upgrading. Please Wait a Moment..." />--
+      <Control name="Msg14" text="Upgrade Success" />
+      <Control name="Msg15" text="Upgrade Fail, Please Retry the Power Off" />
+      <Control name="Msg16" text="Speed_Up Limit Range[1-500]" />
+      
+    </Controls>
+  </Form>
+
+  <Form>
+    <!--升级界面-->
+    <Name>FirmwareForm</Name>
+    <Controls>
+      <Control name="ts_Main" text="Radar Upgrade" />
+      <Control name="A1" text="     Type：" />
+      <Control name="A3" text="Position：" />
+      <Control name="txt_File" text="Firmware File" />
+      <Control name="But_Check" text="Choice" />
+      <Control name="But_UpWAN" text="Upgrade" />
+      <Control name="A8" text="Version：" />
+      <Control name="A9" text="Number：" />
+      <Control name="A10" text=" InitPwd：" />
+      <Control name="txt_No" text=" Radar Number " />
+      <Control name="txt_Pass" text="Firmware Password" />
+      <Control name="But_GetCAN" text="Obtain" />
+      <Control name="A12" text="Serial：" />
+      <Control name="A13" text=" Baud：" />
+    </Controls>
+  </Form>
+
+</Softimite>

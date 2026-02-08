@@ -1,0 +1,139 @@
+Begin Time:2018-08-03 09:13:38.471
+[2018-08-03 09:13:38.472][P:4732/T:4356][dhnetsdk.cpp:118][Info][0] Leave CLIENT_InitEx.
+[2018-08-03 09:13:38.473][P:4732/T:4356][dhnetsdk.cpp:413][Info][0] Enter CLIENT_LoginEx2. [IP=172.4.12.12, port=37777, SpeCap=0, lpDeviceInfo=0027E79C.]
+[2018-08-03 09:13:38.727][P:4732/T:4356][dhnetsdk.cpp:449][Info][0] Leave CLIENT_LoginEx2. [error=0, login ID=247128088.]
+[2018-08-03 09:13:38.730][P:4732/T:4356][dhnetsdk.cpp:794][Info][0] Enter CLIENT_StartRealPlay. [lLoginID=247128088. nChannelID=0. hWnd=0008070C, rType=0, cbRealData=00000000, cbDisconnect=00000000, dwUser=00000000, dwWaitTime=3000.]
+[2018-08-03 09:13:38.827][P:4732/T:4356][DevConfigEx.cpp:8966][Info][0] IN SetupSession PORT=0 and PORT: 37777
+[2018-08-03 09:13:38.857][P:4732/T:4356][dhnetsdk.cpp:846][Info][0] Leave CLIENT_StartRealPlay. [ret=246613832]
+[2018-08-03 09:13:39.952][P:4732/T:4356][dhnetsdk.cpp:612][Info][0] Enter CLIENT_Logout. [lLoginID=247128088.]
+[2018-08-03 09:13:39.955][P:4732/T:5568][TPObject.cpp:599][Error][9000200f] Receive error, ret:-1, err:10054
+[2018-08-03 09:13:39.955][P:4732/T:5568][TPTCPClient.cpp:277][Error][90002007] Receive to iocp error
+[2018-08-03 09:13:39.955][P:4732/T:5568][TPTCPClient.cpp:354][Info][90010007] Disconnect, ip:172.4.12.12, port is 37777
+[2018-08-03 09:13:39.965][P:4732/T:4356][TPTCPClient.cpp:695][Error][90010007] Device is not online, ip:172.4.12.12
+[2018-08-03 09:13:39.966][P:4732/T:4356][dhnetsdk.cpp:634][Info][0] Leave CLIENT_Logout. [ret=1]
+Begin Time:2018-08-03 09:15:31.068
+[2018-08-03 09:15:31.068][P:7104/T:6372][dhnetsdk.cpp:118][Info][0] Leave CLIENT_InitEx.
+[2018-08-03 09:15:31.069][P:7104/T:6372][dhnetsdk.cpp:413][Info][0] Enter CLIENT_LoginEx2. [IP=172.4.12.12, port=37777, SpeCap=0, lpDeviceInfo=005AEA3C.]
+[2018-08-03 09:15:31.382][P:7104/T:6372][dhnetsdk.cpp:449][Info][0] Leave CLIENT_LoginEx2. [error=0, login ID=138993640.]
+[2018-08-03 09:15:31.385][P:7104/T:6372][dhnetsdk.cpp:794][Info][0] Enter CLIENT_StartRealPlay. [lLoginID=138993640. nChannelID=0. hWnd=0012069C, rType=0, cbRealData=00000000, cbDisconnect=00000000, dwUser=00000000, dwWaitTime=3000.]
+[2018-08-03 09:15:31.472][P:7104/T:6372][DevConfigEx.cpp:8966][Info][0] IN SetupSession PORT=0 and PORT: 37777
+[2018-08-03 09:15:31.522][P:7104/T:6372][dhnetsdk.cpp:846][Info][0] Leave CLIENT_StartRealPlay. [ret=138482048]
+[2018-08-03 09:15:33.545][P:7104/T:6372][dhnetsdk.cpp:612][Info][0] Enter CLIENT_Logout. [lLoginID=138993640.]
+[2018-08-03 09:15:33.559][P:7104/T:6372][TPTCPClient.cpp:695][Error][90010007] Device is not online, ip:172.4.12.12
+[2018-08-03 09:15:33.559][P:7104/T:6372][dhnetsdk.cpp:634][Info][0] Leave CLIENT_Logout. [ret=1]
+Begin Time:2018-08-03 13:52:33.232
+[2018-08-03 13:52:33.233][P:7200/T:5864][dhnetsdk.cpp:118][Info][0] Leave CLIENT_InitEx.
+[2018-08-03 13:52:33.234][P:7200/T:5864][dhnetsdk.cpp:413][Info][0] Enter CLIENT_LoginEx2. [IP=172.4.12.12, port=37777, SpeCap=0, lpDeviceInfo=001CEB4C.]
+[2018-08-03 13:52:33.487][P:7200/T:5864][dhnetsdk.cpp:449][Info][0] Leave CLIENT_LoginEx2. [error=0, login ID=141287432.]
+[2018-08-03 13:52:33.490][P:7200/T:5864][dhnetsdk.cpp:794][Info][0] Enter CLIENT_StartRealPlay. [lLoginID=141287432. nChannelID=0. hWnd=000A04CA, rType=0, cbRealData=00000000, cbDisconnect=00000000, dwUser=00000000, dwWaitTime=3000.]
+[2018-08-03 13:52:33.578][P:7200/T:5864][DevConfigEx.cpp:8966][Info][0] IN SetupSession PORT=0 and PORT: 37777
+[2018-08-03 13:52:33.617][P:7200/T:5864][dhnetsdk.cpp:846][Info][0] Leave CLIENT_StartRealPlay. [ret=140775840]
+[2018-08-03 13:52:41.911][P:7200/T:5864][dhnetsdk.cpp:612][Info][0] Enter CLIENT_Logout. [lLoginID=141287432.]
+[2018-08-03 13:52:41.923][P:7200/T:5864][TPTCPClient.cpp:695][Error][90010007] Device is not online, ip:172.4.12.12
+[2018-08-03 13:52:41.923][P:7200/T:5864][dhnetsdk.cpp:634][Info][0] Leave CLIENT_Logout. [ret=1]
+Begin Time:2018-08-31 17:59:43.174
+[2018-08-31 17:59:43.174][P:7328/T:5068][dhnetsdk.cpp:118][Info][0] Leave CLIENT_InitEx.
+[2018-08-31 17:59:43.175][P:7328/T:5068][dhnetsdk.cpp:413][Info][0] Enter CLIENT_LoginEx2. [IP=172.4.12.12, port=37777, SpeCap=0, lpDeviceInfo=06E6DEA8.]
+[2018-08-31 17:59:44.676][P:7328/T:5068][TPTCPClient.cpp:560][Error][90010007] Connect host failed, ip:172.4.12.12
+[2018-08-31 17:59:44.676][P:7328/T:5068][dhdevprob.cpp:2114][Error][9001000d] Failed to create main connection
+[2018-08-31 17:59:44.676][P:7328/T:5068][Manager.cpp:5974][Error][90010002] device is NULL
+[2018-08-31 17:59:44.676][P:7328/T:5068][Manager.cpp:6071][Error][90010002] Login device failed, errorcode:9!
+[2018-08-31 17:59:44.676][P:7328/T:5068][dhnetsdk.cpp:440][Error][90010002] Login failed, ip:172.4.12.12, port:37777, specCap:0!
+[2018-08-31 17:59:44.676][P:7328/T:5068][dhnetsdk.cpp:449][Info][0] Leave CLIENT_LoginEx2. [error=9, login ID=0.]
+[2018-08-31 17:59:44.678][P:7328/T:5068][dhnetsdk.cpp:5526][Info][0] Enter CLIENT_GetLastError.
+[2018-08-31 17:59:44.678][P:7328/T:5068][dhnetsdk.cpp:5529][Info][0] Leave CLIENT_GetLastError.[Error code=8000006b.]
+Begin Time:2018-09-03 11:18:22.294
+[2018-09-03 11:18:22.294][P:976/T:340][dhnetsdk.cpp:118][Info][0] Leave CLIENT_InitEx.
+[2018-09-03 11:18:22.295][P:976/T:340][dhnetsdk.cpp:413][Info][0] Enter CLIENT_LoginEx2. [IP=192.168.0.64, port=37777, SpeCap=0, lpDeviceInfo=06F6E298.]
+[2018-09-03 11:18:23.796][P:976/T:340][TPTCPClient.cpp:560][Error][90010007] Connect host failed, ip:192.168.0.64
+[2018-09-03 11:18:23.796][P:976/T:340][dhdevprob.cpp:2114][Error][9001000d] Failed to create main connection
+[2018-09-03 11:18:23.796][P:976/T:340][Manager.cpp:5974][Error][90010002] device is NULL
+[2018-09-03 11:18:23.796][P:976/T:340][Manager.cpp:6071][Error][90010002] Login device failed, errorcode:9!
+[2018-09-03 11:18:23.796][P:976/T:340][dhnetsdk.cpp:440][Error][90010002] Login failed, ip:192.168.0.64, port:37777, specCap:0!
+[2018-09-03 11:18:23.796][P:976/T:340][dhnetsdk.cpp:449][Info][0] Leave CLIENT_LoginEx2. [error=9, login ID=0.]
+[2018-09-03 11:18:23.798][P:976/T:340][dhnetsdk.cpp:5526][Info][0] Enter CLIENT_GetLastError.
+[2018-09-03 11:18:23.798][P:976/T:340][dhnetsdk.cpp:5529][Info][0] Leave CLIENT_GetLastError.[Error code=8000006b.]
+[2018-09-03 11:18:36.070][P:976/T:340][dhnetsdk.cpp:95][Info][0] Enter CLIENT_InitEx:[cbDisConnect=00000000, dwUser=00000000, lpInitParam=00000000].
+[2018-09-03 11:18:36.070][P:976/T:340][dhnetsdk.cpp:118][Info][0] Leave CLIENT_InitEx.
+[2018-09-03 11:18:36.070][P:976/T:340][dhnetsdk.cpp:413][Info][0] Enter CLIENT_LoginEx2. [IP=192.168.0.64, port=37777, SpeCap=0, lpDeviceInfo=06F6E298.]
+[2018-09-03 11:18:37.570][P:976/T:340][TPTCPClient.cpp:560][Error][90010007] Connect host failed, ip:192.168.0.64
+[2018-09-03 11:18:37.570][P:976/T:340][dhdevprob.cpp:2114][Error][9001000d] Failed to create main connection
+[2018-09-03 11:18:37.570][P:976/T:340][Manager.cpp:5974][Error][90010002] device is NULL
+[2018-09-03 11:18:37.570][P:976/T:340][Manager.cpp:6071][Error][90010002] Login device failed, errorcode:9!
+[2018-09-03 11:18:37.570][P:976/T:340][dhnetsdk.cpp:440][Error][90010002] Login failed, ip:192.168.0.64, port:37777, specCap:0!
+[2018-09-03 11:18:37.570][P:976/T:340][dhnetsdk.cpp:449][Info][0] Leave CLIENT_LoginEx2. [error=9, login ID=0.]
+[2018-09-03 11:18:37.570][P:976/T:340][dhnetsdk.cpp:5526][Info][0] Enter CLIENT_GetLastError.
+[2018-09-03 11:18:37.570][P:976/T:340][dhnetsdk.cpp:5529][Info][0] Leave CLIENT_GetLastError.[Error code=8000006b.]
+[2018-09-03 11:18:47.689][P:976/T:340][dhnetsdk.cpp:95][Info][0] Enter CLIENT_InitEx:[cbDisConnect=00000000, dwUser=00000000, lpInitParam=00000000].
+[2018-09-03 11:18:47.689][P:976/T:340][dhnetsdk.cpp:118][Info][0] Leave CLIENT_InitEx.
+[2018-09-03 11:18:47.689][P:976/T:340][dhnetsdk.cpp:413][Info][0] Enter CLIENT_LoginEx2. [IP=192.168.0.64, port=37777, SpeCap=0, lpDeviceInfo=06F6E298.]
+[2018-09-03 11:18:49.189][P:976/T:340][TPTCPClient.cpp:560][Error][90010007] Connect host failed, ip:192.168.0.64
+[2018-09-03 11:18:49.189][P:976/T:340][dhdevprob.cpp:2114][Error][9001000d] Failed to create main connection
+[2018-09-03 11:18:49.189][P:976/T:340][Manager.cpp:5974][Error][90010002] device is NULL
+[2018-09-03 11:18:49.189][P:976/T:340][Manager.cpp:6071][Error][90010002] Login device failed, errorcode:9!
+[2018-09-03 11:18:49.189][P:976/T:340][dhnetsdk.cpp:440][Error][90010002] Login failed, ip:192.168.0.64, port:37777, specCap:0!
+[2018-09-03 11:18:49.189][P:976/T:340][dhnetsdk.cpp:449][Info][0] Leave CLIENT_LoginEx2. [error=9, login ID=0.]
+[2018-09-03 11:18:49.189][P:976/T:340][dhnetsdk.cpp:5526][Info][0] Enter CLIENT_GetLastError.
+[2018-09-03 11:18:49.190][P:976/T:340][dhnetsdk.cpp:5529][Info][0] Leave CLIENT_GetLastError.[Error code=8000006b.]
+Begin Time:2025-08-19 22:16:20.122
+[2025-08-19 22:16:20.122][P:11296/T:26292][HttpClient.cpp:323][Info][0] Load curl dynamically
+[2025-08-19 22:16:20.122][P:11296/T:26292][HttpClient.cpp:352][Info][0] curl module handle: 00000000
+
+[2025-08-19 22:16:20.141][P:11296/T:26292][AVNetSDKMgr.cpp:350][Info][0] Load avnetsdk library dynamically
+[2025-08-19 22:16:20.344][P:11296/T:26292][AVNetSDKMgr.cpp:374][Info][0] avnetsdk module handle: 15E50000
+
+[2025-08-19 22:16:20.344][P:11296/T:26292][AVNetSDKMgr.cpp:624][Info][0] Load configsdk dynamically
+[2025-08-19 22:16:20.368][P:11296/T:26292][dhnetsdk.cpp:109][Info][0] Leave CLIENT_InitEx.
+[2025-08-19 22:16:20.370][P:11296/T:26292][dhnetsdk.cpp:404][Info][0] Enter CLIENT_LoginEx2. [IP=192.168.0.64, port=37777, SpeCap=0, lpDeviceInfo=00B6E6F0.]
+[2025-08-19 22:16:21.870][P:11296/T:26292][TPTCPClient.cpp:560][Error][90010007] Connect host failed, ip:192.168.0.64
+[2025-08-19 22:16:21.870][P:11296/T:26292][dhdevprob.cpp:2199][Error][9001000d] Failed to create main connection
+[2025-08-19 22:16:21.870][P:11296/T:26292][Manager.cpp:6570][Error][90010002] device is NULL
+[2025-08-19 22:16:21.870][P:11296/T:26292][Manager.cpp:6667][Error][90010002] Login device failed, errorcode:9!
+[2025-08-19 22:16:21.870][P:11296/T:26292][dhnetsdk.cpp:431][Error][90010002] Login failed, ip:192.168.0.64, port:37777, specCap:0!
+[2025-08-19 22:16:21.871][P:11296/T:26292][dhnetsdk.cpp:440][Info][0] Leave CLIENT_LoginEx2. [error=9, login ID=0.]
+[2025-08-19 22:16:21.874][P:11296/T:26292][dhnetsdk.cpp:6036][Info][0] Enter CLIENT_GetLastError.
+[2025-08-19 22:16:21.874][P:11296/T:26292][dhnetsdk.cpp:6039][Info][0] Leave CLIENT_GetLastError.[Error code=8000006b.]
+[2025-08-19 22:16:23.778][P:11296/T:26292][dhnetsdk.cpp:86][Info][0] Enter CLIENT_InitEx:[cbDisConnect=00000000, dwUser=00000000, lpInitParam=00000000].
+[2025-08-19 22:16:23.778][P:11296/T:26292][AVNetSDKMgr.cpp:350][Info][0] Load avnetsdk library dynamically
+[2025-08-19 22:16:23.778][P:11296/T:26292][AVNetSDKMgr.cpp:624][Info][0] Load configsdk dynamically
+[2025-08-19 22:16:23.778][P:11296/T:26292][dhnetsdk.cpp:109][Info][0] Leave CLIENT_InitEx.
+[2025-08-19 22:16:23.778][P:11296/T:26292][dhnetsdk.cpp:404][Info][0] Enter CLIENT_LoginEx2. [IP=192.168.0.64, port=37777, SpeCap=0, lpDeviceInfo=00B6E6F0.]
+[2025-08-19 22:16:25.278][P:11296/T:26292][TPTCPClient.cpp:560][Error][90010007] Connect host failed, ip:192.168.0.64
+[2025-08-19 22:16:25.278][P:11296/T:26292][dhdevprob.cpp:2199][Error][9001000d] Failed to create main connection
+[2025-08-19 22:16:25.278][P:11296/T:26292][Manager.cpp:6570][Error][90010002] device is NULL
+[2025-08-19 22:16:25.278][P:11296/T:26292][Manager.cpp:6667][Error][90010002] Login device failed, errorcode:9!
+[2025-08-19 22:16:25.278][P:11296/T:26292][dhnetsdk.cpp:431][Error][90010002] Login failed, ip:192.168.0.64, port:37777, specCap:0!
+[2025-08-19 22:16:25.278][P:11296/T:26292][dhnetsdk.cpp:440][Info][0] Leave CLIENT_LoginEx2. [error=9, login ID=0.]
+[2025-08-19 22:16:25.278][P:11296/T:26292][dhnetsdk.cpp:6036][Info][0] Enter CLIENT_GetLastError.
+[2025-08-19 22:16:25.279][P:11296/T:26292][dhnetsdk.cpp:6039][Info][0] Leave CLIENT_GetLastError.[Error code=8000006b.]
+Begin Time:2025-08-19 23:43:46.913
+[2025-08-19 23:43:46.913][P:22188/T:16208][HttpClient.cpp:323][Info][0] Load curl dynamically
+[2025-08-19 23:43:46.913][P:22188/T:16208][HttpClient.cpp:352][Info][0] curl module handle: 00000000
+
+[2025-08-19 23:43:46.928][P:22188/T:16208][AVNetSDKMgr.cpp:350][Info][0] Load avnetsdk library dynamically
+[2025-08-19 23:43:46.941][P:22188/T:16208][AVNetSDKMgr.cpp:374][Info][0] avnetsdk module handle: 1D1C0000
+
+[2025-08-19 23:43:46.941][P:22188/T:16208][AVNetSDKMgr.cpp:624][Info][0] Load configsdk dynamically
+[2025-08-19 23:43:46.948][P:22188/T:16208][dhnetsdk.cpp:109][Info][0] Leave CLIENT_InitEx.
+[2025-08-19 23:43:46.949][P:22188/T:16208][dhnetsdk.cpp:404][Info][0] Enter CLIENT_LoginEx2. [IP=192.168.4.11, port=37777, SpeCap=0, lpDeviceInfo=012FEBB0.]
+[2025-08-19 23:43:48.449][P:22188/T:16208][TPTCPClient.cpp:560][Error][90010007] Connect host failed, ip:192.168.4.11
+[2025-08-19 23:43:48.449][P:22188/T:16208][dhdevprob.cpp:2199][Error][9001000d] Failed to create main connection
+[2025-08-19 23:43:48.449][P:22188/T:16208][Manager.cpp:6570][Error][90010002] device is NULL
+[2025-08-19 23:43:48.449][P:22188/T:16208][Manager.cpp:6667][Error][90010002] Login device failed, errorcode:9!
+[2025-08-19 23:43:48.449][P:22188/T:16208][dhnetsdk.cpp:431][Error][90010002] Login failed, ip:192.168.4.11, port:37777, specCap:0!
+[2025-08-19 23:43:48.449][P:22188/T:16208][dhnetsdk.cpp:440][Info][0] Leave CLIENT_LoginEx2. [error=9, login ID=0.]
+[2025-08-19 23:43:48.450][P:22188/T:16208][dhnetsdk.cpp:6036][Info][0] Enter CLIENT_GetLastError.
+[2025-08-19 23:43:48.450][P:22188/T:16208][dhnetsdk.cpp:6039][Info][0] Leave CLIENT_GetLastError.[Error code=8000006b.]
+[2025-08-19 23:43:49.993][P:22188/T:16208][dhnetsdk.cpp:86][Info][0] Enter CLIENT_InitEx:[cbDisConnect=00000000, dwUser=00000000, lpInitParam=00000000].
+[2025-08-19 23:43:49.993][P:22188/T:16208][AVNetSDKMgr.cpp:350][Info][0] Load avnetsdk library dynamically
+[2025-08-19 23:43:49.993][P:22188/T:16208][AVNetSDKMgr.cpp:624][Info][0] Load configsdk dynamically
+[2025-08-19 23:43:49.993][P:22188/T:16208][dhnetsdk.cpp:109][Info][0] Leave CLIENT_InitEx.
+[2025-08-19 23:43:49.993][P:22188/T:16208][dhnetsdk.cpp:404][Info][0] Enter CLIENT_LoginEx2. [IP=192.168.4.11, port=37777, SpeCap=0, lpDeviceInfo=012FEBB0.]
+[2025-08-19 23:43:51.495][P:22188/T:16208][TPTCPClient.cpp:560][Error][90010007] Connect host failed, ip:192.168.4.11
+[2025-08-19 23:43:51.495][P:22188/T:16208][dhdevprob.cpp:2199][Error][9001000d] Failed to create main connection
+[2025-08-19 23:43:51.495][P:22188/T:16208][Manager.cpp:6570][Error][90010002] device is NULL
+[2025-08-19 23:43:51.495][P:22188/T:16208][Manager.cpp:6667][Error][90010002] Login device failed, errorcode:9!
+[2025-08-19 23:43:51.495][P:22188/T:16208][dhnetsdk.cpp:431][Error][90010002] Login failed, ip:192.168.4.11, port:37777, specCap:0!
+[2025-08-19 23:43:51.495][P:22188/T:16208][dhnetsdk.cpp:440][Info][0] Leave CLIENT_LoginEx2. [error=9, login ID=0.]
+[2025-08-19 23:43:51.495][P:22188/T:16208][dhnetsdk.cpp:6036][Info][0] Enter CLIENT_GetLastError.
+[2025-08-19 23:43:51.495][P:22188/T:16208][dhnetsdk.cpp:6039][Info][0] Leave CLIENT_GetLastError.[Error code=8000006b.]
